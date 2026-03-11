@@ -14,7 +14,7 @@ Automated API testing suite for the **Swagger PetStore** using **RestAssured**, 
 ##  Setup
 Clone the repository:
 
-git clone https://github.com/MeryemVarli/API-Automation-PetStoreDemo
+git clone https://github.com/MeryemVarli/API-Automation-PetStoreDemo.git
 
 
 # **Features Tested**
